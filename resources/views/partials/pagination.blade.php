@@ -1,0 +1,1 @@
+@if($paginator->hasPages())<nav class="pagination" aria-label="Pagination">@if($paginator->onFirstPage())<span>← Previous</span>@else<a href="{{ $paginator->previousPageUrl() }}">← Previous</a>@endif<span>{{ $paginator->currentPage() }} / {{ $paginator->lastPage() }}</span>@if($paginator->hasMorePages())<a href="{{ $paginator->nextPageUrl() }}">Next →</a>@endif</nav>@endif

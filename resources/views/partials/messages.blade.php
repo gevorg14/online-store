@@ -1,0 +1,1 @@
+<div class="messages" aria-live="polite">@if(session('success'))<div class="notice success">{{ session('success') }}</div>@endif @if($errors->any())<div class="notice error" role="alert">{{ $errors->first() }}</div>@endif</div>
